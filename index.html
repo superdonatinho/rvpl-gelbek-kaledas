@@ -17,8 +17,8 @@
   .stat small{font-size:9px;letter-spacing:.45px}
   .stat strong{font-size:clamp(18px,5vw,22px);margin-top:3px}
   .arena-wrap{border-radius:15px;border-width:1px}
-  canvas{width:100%;height:auto;touch-action:none;cursor:default}
-  .overlay{padding:12px}
+  canvas{display:block;width:100%;height:clamp(330px,58svh,440px);touch-action:none;cursor:default;object-fit:fill}
+  .overlay{padding:12px;align-items:center;overflow-y:auto}\n  .panel{max-height:calc(100% - 4px);overscroll-behavior:contain}
   .panel{width:min(360px,100%);padding:20px 17px;border-radius:19px;max-height:calc(100% - 12px);overflow-y:auto}
   .panel .emoji{font-size:40px}
   .panel h2{font-size:24px;margin:6px 0}
